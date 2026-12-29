@@ -113,14 +113,11 @@ tbody th{white-space:nowrap;width:1%}
 .grid+p{margin-top:1rem}
 .grid.actions{grid-template-columns:repeat(3,1fr)}
 @media(max-width:640px){.grid.actions{grid-template-columns:1fr}}
-.people{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
-main .people li{max-width:none;background:var(--blue-bg);border-radius:14px;padding:1.3rem .8rem;text-align:center;display:flex;flex-direction:column;align-items:center;line-height:1.35}
+.people{list-style:none;margin:1.4rem 0 0;padding:0;display:grid;gap:1.6rem 1rem;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+main .people li{max-width:none;text-align:center;display:flex;flex-direction:column;align-items:center;line-height:1.35}
 .people b{color:var(--navy)}
 .people li>span:last-child{font-size:.9rem;color:var(--muted);margin-top:.2rem}
-.avatar{width:68px;height:68px;border-radius:50%;background:var(--blue);color:#fff;border:3px solid #fff;box-shadow:0 0 0 2px var(--blue);display:flex;align-items:center;justify-content:center;font-size:1.35rem;font-weight:700;margin-bottom:.8rem}
-main .people .chair{grid-column:1/-1;background:var(--navy);padding:1.6rem 1rem}
-.people .chair b{color:#fff;font-size:1.2rem}
-.people .chair>span:last-child{color:#dbe6f3;font-size:1rem}
-.chair .avatar{width:88px;height:88px;font-size:1.7rem;background:var(--gold);color:#12325c;box-shadow:0 0 0 2px var(--gold)}
-@media(max-width:1450px){.people{grid-template-columns:1fr 1fr}}
-@media(max-width:400px){.people{gap:.7rem}}
+.avatar{width:76px;height:76px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:700;margin-bottom:.7rem}
+.icon{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:12px;background:var(--blue-bg);color:var(--blue);margin-bottom:.8rem}
+.icon.no{background:#fdeceb;color:#b3382c}
+.icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
