@@ -71,18 +71,4 @@
       });
     });
   });
-
-  var MEETINGS = ['2027-01-26','2027-02-23','2027-03-23','2027-04-20','2027-05-25','2027-06-15'];
-  var now = new Date();
-  function start(d){ return new Date(d + 'T18:30'); }
-  function text(d){ return start(d).toLocaleDateString('pl-PL', {weekday:'long', day:'numeric', month:'long', year:'numeric'}) + ', 18:30'; }
-  var next = document.getElementById('next-meeting');
-  if (next) {
-    var n = MEETINGS.filter(function(d){ return start(d) > now; })[0];
-    next.textContent = n ? text(n) : 'Terminy na nowy rok szkolny podamy we wrześniu.';
-  }
-  var list = document.getElementById('meetings');
-  if (list) MEETINGS.forEach(function(d){
-    var li = document.createElement('li'); li.textContent = text(d); if (start(d) < now) li.className = 'past'; list.appendChild(li);
-  });
 })();

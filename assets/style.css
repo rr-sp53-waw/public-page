@@ -88,9 +88,6 @@ input[type=radio]{width:auto}
 #qr{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;min-height:210px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:.9rem;color:var(--muted)}
 #qr svg{width:100%;height:auto;display:block}
 .acct{font-size:1.15rem;font-weight:700;letter-spacing:.02em;font-variant-numeric:tabular-nums}
-.dates{list-style:none;padding:0;margin:0}
-.dates li{padding:.45rem 0;border-bottom:1px solid var(--line)}
-.dates li.past{color:var(--muted);text-decoration:line-through}
 footer{background:var(--blue);color:#fff;padding:1.8rem 18px;font-size:.95rem}
 footer>div{max-width:1290px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1.5rem 3rem;justify-content:space-between}
 footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;flex:1 1 320px;align-content:flex-start}
@@ -109,3 +106,6 @@ footer a{color:#fff;text-decoration:none}
 .grid .big{font-size:1.45rem}
 main p,main ol,main li{max-width:125ch}
 @media(min-width:1500px){.actions,.grid.actions:has(>:nth-child(4):last-child),.grid:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}.pay{grid-template-columns:1fr 260px;gap:3rem}}
+.photo{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;margin-bottom:.9rem;border:1px dashed #c99700;border-radius:8px;background:#fff1c2;color:#5c4300;font-size:.9rem}
+tbody th{white-space:nowrap;width:1%}
+.grid+p{margin-top:1rem}
