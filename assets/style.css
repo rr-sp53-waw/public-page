@@ -9,7 +9,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .logos{display:flex;align-items:center;justify-content:space-between;max-width:1290px;margin:0 auto;padding:1rem 18px}
 .logo-ph{border:1px dashed #9fb0c0;border-radius:8px;color:var(--muted);padding:.9rem 1.2rem;font-size:.9rem}
 .burger{display:none;font:inherit;font-weight:700;background:var(--blue-bg);color:var(--navy);border:0;border-radius:8px;padding:.4rem .8rem;font-size:1.3rem;cursor:pointer}
-.schoolnav{background:var(--blue)}
+.schoolnav{background:var(--blue);font-size:17px}
 .schoolnav ul{list-style:none;margin:0;padding:0}
 .schoolnav>ul{display:flex;justify-content:center}
 .schoolnav li{position:relative;display:flex;align-items:center}
@@ -29,9 +29,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .banner{background:var(--navy);color:#fff;display:flex;align-items:center;gap:2rem;padding:36px 3.6%}
 .banner h1{flex:0 0 25%;color:#fff;font-size:2rem;margin:0}
 .banner p{border-left:2px solid var(--gold);margin:0;padding:1.1rem 0 1.1rem 2rem;font:italic 1.5rem/1.4 "Marck Script",Georgia,serif}
-.crumbs{max-width:1290px;margin:0 auto;padding:1.4rem 12px .4rem;font-size:.88rem}
-.tabs{display:flex;align-items:flex-start;max-width:1000px;margin:2rem auto 3rem;padding:0 18px}
-.side{flex:0 0 288px;display:flex;flex-direction:column;gap:5px}
+.crumbs{margin:0;padding:1.4rem 10px .4rem;font-size:.88rem}
+.tabs{display:flex;align-items:flex-start;margin:2rem 0 3rem;padding:0 160px}
+.side{flex:0 0 30%;display:flex;flex-direction:column;gap:5px}
 .side a{display:flex;justify-content:space-between;gap:.5rem;background:var(--blue-bg);color:var(--navy);border-left:5px solid #d3e0eb;padding:.8rem 1.1rem;font-weight:700;font-size:1rem;text-decoration:none}
 .side a::after{content:"›";font-size:1.3rem;line-height:1.1}
 .side a:hover{border-left-color:var(--blue)}
@@ -45,7 +45,7 @@ h3{font-size:1.35rem;margin:2.3rem 0 .7rem}
 h4{font-size:1.12rem;margin:1.6rem 0 .5rem}
 .card h4{font-size:1.05rem;margin:0 0 .3rem}
 p{margin:.4rem 0 .9rem}
-.lead{font-size:1.15rem;color:var(--muted);max-width:680px;margin-bottom:1.6rem}
+.lead{font-size:1.15rem;color:var(--muted);margin-bottom:1.6rem}
 .grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(185px,1fr))}
 .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.2rem 1.3rem}
 .card>:last-child{margin-bottom:0}
@@ -102,8 +102,10 @@ footer a{color:#fff;text-decoration:none}
 .schoolnav>ul{display:block}.schoolnav li{flex-wrap:wrap;border-bottom:1px solid #252a32}.schoolnav a{flex:1;padding:.8rem .4rem}
 .has-sub>button{border-left:1px solid #252a32;padding:1.1rem}.has-sub.open>ul{display:block;flex:0 0 100%;padding-left:.9rem;border-top:1px solid #252a32}.has-sub li:last-child{border:0}.schoolnav a.current{color:#6aa9e9}
 
-.tabs{flex-direction:column;align-items:stretch;gap:5px;margin-top:1rem}.side{display:contents}main{order:1;border:0;padding:1.2rem 0 1.8rem}.side a.after{order:2}}
+.tabs{flex-direction:column;align-items:stretch;gap:5px;margin-top:1rem;padding:0 18px}.side{display:contents}main{order:1;border:0;padding:1.2rem 0 1.8rem}.side a.after{order:2}}
 @media(max-width:640px){.banner{flex-direction:column;align-items:stretch;gap:1rem;padding:1.25rem 1rem}.banner h1{font-size:1.7rem}.banner p{border-left:0;border-top:2px solid var(--gold);padding:1rem 0 0;font-size:1.25rem}
 .plans,.pay{grid-template-columns:1fr}.actions{gap:.7rem}.actions a{padding:1rem}.kid{grid-template-columns:1fr auto;margin-bottom:1rem}.kid input{grid-column:1/-1}}
 @media(min-width:641px){.grid:has(>:nth-child(4):last-child){grid-template-columns:1fr 1fr}}
 .grid .big{font-size:1.45rem}
+main p,main ol,main li{max-width:125ch}
+@media(min-width:1500px){.actions,.grid.actions:has(>:nth-child(4):last-child),.grid:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}.pay{grid-template-columns:1fr 260px;gap:3rem}}
