@@ -9,4 +9,6 @@ Wersja robocza do zebrania uwag, wzór układu i tekstów dla zakładki „Rada 
 - Strona jest statyczna: bez aktualności i terminów. Raz w roku: wydatki, sprawozdania, priorytety, składki.
 - Pola do uzupełnienia mają klasę `todo` (żółte tło).
 
-Repozytorium i jego historia są publiczne. Nie dodawaj nazwisk, telefonów, prawdziwego numeru konta ani niezatwierdzonych treści.
+Repozytorium i jego historia są publiczne. Nie dodawaj telefonów, adresów prywatnych, nazwisk bez zgody (prezydium 2026/2027 wyraziło zgodę), prawdziwego numeru konta ani niezatwierdzonych treści.
+
+Zdjęcia w `assets/` są poglądowe (CC0), do podmiany na zdjęcia ze szkoły: „Rosebank foosball table” i „Picnic table curves” z Wikimedia Commons, sala lekcyjna z rawpixel.

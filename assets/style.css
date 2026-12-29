@@ -106,6 +106,21 @@ footer a{color:#fff;text-decoration:none}
 .grid .big{font-size:1.45rem}
 main p,main ol,main li{max-width:125ch}
 @media(min-width:1500px){.actions,.grid.actions:has(>:nth-child(4):last-child),.grid:has(>:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}.pay{grid-template-columns:1fr 260px;gap:3rem}}
-.photo{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;margin-bottom:.9rem;border:1px dashed #c99700;border-radius:8px;background:#fff1c2;color:#5c4300;font-size:.9rem}
+.photo{position:relative;margin:0 0 .9rem}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.photo figcaption{position:absolute;right:.4rem;bottom:.4rem;background:rgba(0,0,0,.65);color:#fff;font-size:.75rem;padding:.1rem .45rem;border-radius:4px}
 tbody th{white-space:nowrap;width:1%}
 .grid+p{margin-top:1rem}
+.grid.actions{grid-template-columns:repeat(3,1fr)}
+@media(max-width:640px){.grid.actions{grid-template-columns:1fr}}
+.people{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:1rem;grid-template-columns:repeat(4,1fr)}
+main .people li{max-width:none;background:var(--blue-bg);border-radius:14px;padding:1.3rem .8rem;text-align:center;display:flex;flex-direction:column;align-items:center;line-height:1.35}
+.people b{color:var(--navy)}
+.people li>span:last-child{font-size:.9rem;color:var(--muted);margin-top:.2rem}
+.avatar{width:68px;height:68px;border-radius:50%;background:var(--blue);color:#fff;border:3px solid #fff;box-shadow:0 0 0 2px var(--blue);display:flex;align-items:center;justify-content:center;font-size:1.35rem;font-weight:700;margin-bottom:.8rem}
+main .people .chair{grid-column:1/-1;background:var(--navy);padding:1.6rem 1rem}
+.people .chair b{color:#fff;font-size:1.2rem}
+.people .chair>span:last-child{color:#dbe6f3;font-size:1rem}
+.chair .avatar{width:88px;height:88px;font-size:1.7rem;background:var(--gold);color:#12325c;box-shadow:0 0 0 2px var(--gold)}
+@media(max-width:1450px){.people{grid-template-columns:1fr 1fr}}
+@media(max-width:400px){.people{gap:.7rem}}
