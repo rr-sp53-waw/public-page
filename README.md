@@ -3,7 +3,8 @@
 Wersja robocza do zebrania uwag, wzór układu i tekstów dla zakładki „Rada Rodziców” na stronie szkoły. To nie jest oficjalna strona.
 
 - Zwykły HTML, CSS i JavaScript, bez budowania. Podgląd: otwórz `index.html` w przeglądarce.
-- Menu i stopka: `assets/site.js` (tam też terminy zebrań). Kalkulator składki i kod QR: `assets/wplaty.js`.
+- Układ naśladuje podstronę szkoły: 6 zakładek po lewej jak w oryginale, na telefonie akordeon. Logo i herb celowo pominięte.
+- Menu, zakładki i stopka: `assets/site.js` (tam też terminy zebrań). Kalkulator składki i kod QR: `assets/wplaty.js`.
 - Publikacja: https://rr-sp53-waw.github.io/public-page/ z gałęzi `gh-pages`. Po zmianach: `git push origin main main:gh-pages`.
 - Pola do uzupełnienia mają klasę `todo` (żółte tło).
 

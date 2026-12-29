@@ -1,14 +1,22 @@
 (function(){
-  var PAGES = [
-    ['wplaty.html','Wpłaty i 1,5%'],['na-co.html','Na co idą pieniądze'],['dofinansowanie.html','Dofinansowanie'],
-    ['kontakt.html','Masz sprawę?'],['dzialania.html','Co robimy'],['o-radzie.html','O Radzie']
-  ];
-  var here = location.pathname.split('/').pop() || 'index.html';
-  document.querySelector('header.top').innerHTML = '<div class="wrap"><a href="index.html"><img src="assets/logo-rr.png" alt="Rada Rodziców przy SP nr 53 - strona główna"></a>' +
-    '<button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button><nav id="menu" aria-label="Menu główne">' +
-    PAGES.map(function(p){ return '<a href="' + p[0] + '"' + (p[0] === here ? ' aria-current="page"' : '') + '>' + p[1] + '</a>'; }).join('') + '</nav></div>';
-  document.querySelector('footer').innerHTML = '<div class="wrap"><span>Rada Rodziców przy SP nr 53 im. Mariusza Zaruskiego, ul. Rudzka 6, 01-689 Warszawa</span>' +
-    '<span><a href="mailto:sp53zaruski@gmail.com">sp53zaruski@gmail.com</a> · <a href="https://zaruski.edu.pl/">strona szkoły</a></span></div>';
+  // Nagłówek i menu szkoły: tylko tło dla układu, linki prowadzą do prawdziwej strony
+  var SCHOOL = [['Strona Główna','/'],['Z życia Szkoły','/aktualnosci/'],['Szkoła','/szkola/'],['Rodzice','/rodzice/'],['Uczniowie','/uczniowie/'],
+    ['Bezpieczeństwo','/bezpieczenstwo/'],['Kalendarz','/wydarzenia/'],['Kontakt','/kontakt/'],['BIP','/bip/']];
+  var TABS = [['index.html','Rada Rodziców'],['o-radzie.html','O Radzie Rodziców'],['kontakt.html','Kontakt z Radą Rodziców'],
+    ['dzialania.html','Działania Rady Rodziców'],['fundusze.html','Fundusze Rady Rodziców'],['dokumenty.html','Dokumenty Rady Rodziców']];
+  function school(x){ return '<a href="https://zaruski.edu.pl' + x[1] + '">' + x[0] + '</a>'; }
+  document.querySelector('header.school').innerHTML =
+    '<div class="logos"><span class="logo-ph">logo szkoły</span><button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>' +
+    '<nav id="menu" class="schoolnav" aria-label="Menu szkoły">' + SCHOOL.map(school).join('') + '</nav>' +
+    '<div class="banner"><h1>Rada Rodziców</h1><p>„Szkoła i rodzice - różne role, wspólny cel”</p></div>' +
+    '<p class="crumbs">' + school(['Strona główna','/']) + ' › ' + school(['Rodzice','/rodzice/']) + ' › Rada Rodziców</p>';
+  var here = location.pathname.split('/').pop() || 'index.html', after = false;
+  document.querySelector('.side').innerHTML = TABS.map(function(t){
+    var on = t[0] === here, html = '<a href="' + t[0] + '"' + (on ? ' aria-current="page"' : '') + (after ? ' class="after"' : '') + '>' + t[1] + '</a>';
+    if (on) after = true;
+    return html;
+  }).join('');
+  document.querySelector('footer').innerHTML = '<div><nav aria-label="Stopka">' + SCHOOL.map(school).join('') + '</nav><p><b>SZKOŁA PODSTAWOWA NR 53</b><br>im. Mariusza Zaruskiego<br>ul. Rudzka 6, 01-689 Warszawa</p></div>';
   var burger = document.querySelector('.burger'), nav = document.getElementById('menu');
   burger.addEventListener('click', function(){ burger.setAttribute('aria-expanded', nav.classList.toggle('open')); });
 

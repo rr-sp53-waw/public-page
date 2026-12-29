@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Fundusze Rady Rodziców - prototyp podstrony Rady Rodziców SP 53</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="proto"><b>Prototyp - wersja robocza.</b> To nie jest oficjalna strona szkoły ani Rady Rodziców. Pola <span class="todo">na żółto</span> są do uzupełnienia. <a href="https://zaruski.edu.pl/rodzice/rada-rodzicow/">Oficjalna strona</a></div>
+<header class="school"></header>
+<div class="tabs">
+<nav class="side" aria-label="Rada Rodziców"></nav>
+<main>
+<h2>Fundusze Rady Rodziców</h2>
+<nav class="jump" aria-label="Na tej stronie"><a href="#skladka">Składka</a><a href="#podatek">1,5% podatku</a><a href="#konkursy">Konkursy</a><a href="#wydatki">Na co idą pieniądze</a><a href="#dofinansowanie">Dofinansowanie</a></nav>
+<p class="lead">Składka jest dobrowolna. Każda wpłata, także mniejsza niż proponowana, trafia na działania dla uczniów.</p>
+<div class="warn"><b>To prototyp, nie wpłacaj na podstawie tej strony.</b> Numer konta i kod QR są przykładowe.</div>
+<h3 id="skladka">Składka na Radę Rodziców</h3>
+<p>Proponujemy 30&nbsp;zł miesięcznie za pierwsze dziecko i 20&nbsp;zł za drugie i każde kolejne. Najwygodniej wpłacić raz na semestr albo raz na rok.</p>
+<fieldset class="plans"><legend>Za jaki okres wpłacasz?</legend>
+<label><input type="radio" name="period" value="m"> miesiąc<div class="big">30&nbsp;zł</div><span class="small">kolejne dziecko 20&nbsp;zł</span></label>
+<label><input type="radio" name="period" value="s" checked> semestr<div class="big">150&nbsp;zł</div><span class="small">kolejne dziecko 100&nbsp;zł</span></label>
+<label><input type="radio" name="period" value="r"> cały rok<div class="big">300&nbsp;zł</div><span class="small">kolejne dziecko 200&nbsp;zł</span></label>
+</fieldset>
+<div class="card" style="margin-top:1rem">
+<h4>Przygotuj przelew</h4>
+<p class="small">Dane zostają w Twojej przeglądarce. Strona nigdzie ich nie wysyła ani nie zapisuje.</p>
+<div class="pay"><div>
+<div id="kids"></div>
+<button class="btn sec" type="button" id="add">Dodaj rodzeństwo</button>
+<p style="margin-top:1.2rem"><span class="small">Kwota</span><br><span class="big" id="sum" aria-live="polite">150&nbsp;zł</span></p>
+<p><span class="small">Odbiorca</span><br><b>Rada Rodziców przy SP nr&nbsp;53</b></p>
+<p><span class="small">Numer konta (przykładowy)</span><br><span class="acct" id="acct">00 0000 0000 0000 0000 0000 0000</span><br><button class="btn sec" type="button" data-copy="acct">Kopiuj numer</button></p>
+<p><span class="small">Tytuł przelewu</span><br><b id="title">Składka RR - Imię Nazwisko klasa</b><br><button class="btn sec" type="button" id="copy-title" data-copy="title">Kopiuj tytuł</button></p>
+</div><div><div id="qr">Kod QR do przelewu</div><p class="small">Zeskanuj w aplikacji banku i przed zatwierdzeniem sprawdź numer konta.</p></div></div>
+</div>
+<div class="note"><b>Rada nie zmienia numeru konta mailem ani SMS-em.</b> Jeśli dostaniesz wiadomość o nowym koncie, nie wpłacaj i daj nam znać.</div>
+<h3 id="podatek">1,5% podatku</h3>
+<p>Nic Cię to nie kosztuje: to część podatku, którą i tak płacisz. W rozliczeniach za 2024 rok rodzice przekazali w ten sposób 21&nbsp;273,30&nbsp;zł.</p>
+<div class="grid">
+<div class="card"><p class="small">Numer KRS</p><p class="big"><span class="todo">do potwierdzenia</span></p></div>
+<div class="card"><p class="small">Cel szczegółowy</p><p class="big"><span class="todo">do potwierdzenia</span></p></div>
+</div>
+<h4 style="margin-top:1.4rem">Jak to zrobić w usłudze Twój e-PIT</h4>
+<ol class="steps"><li>Od 15 lutego zaloguj się na <a href="https://www.podatki.gov.pl/">podatki.gov.pl</a> i otwórz swoje zeznanie.</li><li>Znajdź część o przekazaniu 1,5% podatku i wpisz numer KRS.</li><li>Uzupełnij cel szczegółowy. Bez niego pieniądze nie trafią do naszej szkoły.</li><li>Wyślij zeznanie do 30 kwietnia.</li></ol>
+<p>Rozlicza Cię pracodawca, księgowa albo program? Podaj im numer KRS i cel szczegółowy.</p>
+<h3 id="konkursy">Opłaty za konkursy zewnętrzne</h3>
+<p>Za konkurs nie płacisz bezpośrednio na konto Rady. Przekaż pieniądze skarbnikowi klasy, a on zrobi jeden przelew za wszystkich uczestników.</p>
+<h3 id="wydatki">Na co idą pieniądze</h3>
+<p>O wydatkach decyduje Rada, czyli przedstawiciele wszystkich klas. Co roku publikujemy sprawozdanie.</p>
+<h4>Wydatki w roku 2025/2026: 22&nbsp;353,05&nbsp;zł</h4>
+<div class="scroll"><table><thead><tr><th>Cel</th><th class="n">Kwota</th></tr></thead><tbody>
+<tr><td>Nagrody i statuetki: konkursy, Akademia Zaruskiego, talenty<span class="bar" style="width:100%"></span></td><td class="n">8&nbsp;909,04&nbsp;zł</td></tr>
+<tr><td>Dzień Dziecka, mikołajki, bal karnawałowy<span class="bar" style="width:46.6%"></span></td><td class="n">4&nbsp;153,15&nbsp;zł</td></tr>
+<tr><td>Absolwenci: kubki i bal klas 8<span class="bar" style="width:42.6%"></span></td><td class="n">3&nbsp;795,00&nbsp;zł</td></tr>
+<tr><td>Warsztaty „Jak reagować w sytuacji niebezpieczeństwa?” dla klas 8<span class="bar" style="width:22.4%"></span></td><td class="n">2&nbsp;000,00&nbsp;zł</td></tr>
+<tr><td>Dofinansowanie wycieczek<span class="bar" style="width:17.8%"></span></td><td class="n">1&nbsp;588,00&nbsp;zł</td></tr>
+<tr><td>Budżet Uczniowski<span class="bar" style="width:14.6%"></span></td><td class="n">1&nbsp;300,00&nbsp;zł</td></tr>
+<tr><td>Dzień Nauczyciela i opłaty bankowe<span class="bar" style="width:6.8%"></span></td><td class="n">607,86&nbsp;zł</td></tr>
+</tbody></table></div>
+<h4>Zakupy z 1,5% podatku</h4>
+<div class="grid">
+<div class="card"><p class="big">23&nbsp;129,60&nbsp;zł</p><h4>Monitor interaktywny i projektor</h4><p>Rok szkolny 2024/2025. <span class="todo">zdjęcie ze szkoły</span></p></div>
+<div class="card"><p class="big">12&nbsp;000&nbsp;zł</p><h4>3 stoły do piłkarzyków</h4><p>Rok szkolny 2024/2025. <span class="todo">zdjęcie ze szkoły</span></p></div>
+<div class="card"><h4>Co dalej?</h4><p>Pytamy o potrzeby rodziców i uczniów, a potem porównamy je z planami szkoły. Decyzję podejmie Rada. <span class="todo">lista zakupów po głosowaniu</span></p></div>
+</div>
+<h4>Wydatki z konta Rady w poprzednich latach</h4>
+<div class="scroll"><table><thead><tr><th>Rok szkolny</th><th class="n">Kwota</th></tr></thead><tbody>
+<tr><td>2025/2026<span class="bar" style="width:44.5%"></span></td><td class="n">22&nbsp;353,05&nbsp;zł</td></tr>
+<tr><td>2024/2025<span class="bar" style="width:38.9%"></span></td><td class="n">19&nbsp;516,02&nbsp;zł</td></tr>
+<tr><td>2023/2024<span class="bar" style="width:54.4%"></span></td><td class="n">27&nbsp;294,52&nbsp;zł</td></tr>
+<tr><td>2022/2023<span class="bar" style="width:100%"></span></td><td class="n">50&nbsp;217,96&nbsp;zł</td></tr>
+</tbody></table></div>
+<p class="small">Bez zakupów z 1,5%. W roku 2022/2023 największym wydatkiem była klasa pod chmurką (19&nbsp;282,76&nbsp;zł).</p>
+<p><a href="dokumenty.html#sprawozdania">Pełne sprawozdania</a></p>
+<h3 id="dofinansowanie">Dofinansowanie dla ucznia</h3>
+<p>Koszt wycieczki lub zielonej szkoły jest dla Was za wysoki? Napisz do nas. Rada co roku pomaga w takich sytuacjach.</p>
+<div class="warn"><b>Do ustalenia w Radzie:</b> zasady poniżej to propozycja układu strony. Kwoty, terminy i sposób składania wniosku musi zatwierdzić Rada.</div>
+<div class="grid">
+<div class="card"><h4>Na co</h4><p>Wycieczki klasowe i zielone szkoły. <span class="todo">czy coś jeszcze?</span></p></div>
+<div class="card"><h4>Dla kogo</h4><p>Dla uczniów w trudnej sytuacji materialnej. <span class="todo">kryteria</span></p></div>
+<div class="card"><h4>Ile</h4><p><span class="todo">maksymalna kwota lub część kosztu</span></p></div>
+</div>
+<h4>Jak złożyć wniosek</h4>
+<ol class="steps"><li>Napisz do Rady albo porozmawiaj z wychowawcą. <span class="todo">adres lub formularz</span></li><li>Podaj cel, koszt i termin wpłaty. Nie musisz opisywać szczegółów swojej sytuacji. <span class="todo">do potwierdzenia</span></li><li>Odpowiemy w ciągu <span class="todo">liczba dni</span>.</li><li>Pieniądze przekażemy <span class="todo">komu: organizatorowi czy szkole</span>.</li></ol>
+<div class="note"><b>Poufność.</b> Wniosek widzi tylko <span class="todo">kto rozpatruje wnioski</span>. Inni rodzice z klasy się o nim nie dowiedzą.</div>
+<h4>Klasa, nauczyciel lub świetlica</h4>
+<p>O wsparcie nagród, warsztatów i wydarzeń mogą wystąpić także klasy i nauczyciele. W zgłoszeniu podaj cel, kwotę, liczbę uczniów i termin. <span class="todo">terminy i limity</span></p>
+</main>
+</div>
+<footer></footer>
+<script src="assets/site.js"></script>
+<script src="assets/qrcode.js"></script>
+<script src="assets/wplaty.js"></script>
+</body>
+</html>
