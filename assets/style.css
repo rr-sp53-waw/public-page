@@ -8,10 +8,24 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .school a{text-decoration:none}
 .logos{display:flex;align-items:center;justify-content:space-between;max-width:1290px;margin:0 auto;padding:1rem 18px}
 .logo-ph{border:1px dashed #9fb0c0;border-radius:8px;color:var(--muted);padding:.9rem 1.2rem;font-size:.9rem}
-.burger{display:none;font:inherit;font-weight:700;background:var(--blue-bg);color:var(--navy);border:0;border-radius:8px;padding:.6rem 1rem;cursor:pointer}
-.schoolnav{background:var(--blue);display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem 1.3rem;padding:.6rem 18px}
-.schoolnav a{color:#fff}
-.schoolnav a:hover{text-decoration:underline}
+.burger{display:none;font:inherit;font-weight:700;background:var(--blue-bg);color:var(--navy);border:0;border-radius:8px;padding:.4rem .8rem;font-size:1.3rem;cursor:pointer}
+.schoolnav{background:var(--blue)}
+.schoolnav ul{list-style:none;margin:0;padding:0}
+.schoolnav>ul{display:flex;justify-content:center}
+.schoolnav li{position:relative;display:flex;align-items:center}
+.schoolnav a{color:#f7fafc;padding:.65rem .62rem;text-decoration:none}
+.schoolnav button{font:inherit;background:none;border:0;color:#fff;cursor:pointer}
+.has-sub>a{padding-right:.2rem}
+.has-sub>button{padding:.65rem .62rem .65rem .2rem}
+.has-sub>button::before{content:"";display:block;width:.42rem;height:.42rem;border:solid;border-width:0 1.5px 1.5px 0;transform:translateY(-25%) rotate(45deg)}
+.has-sub.open>button::before{transform:translateY(25%) rotate(225deg)}
+.schoolnav .close{display:none}
+.has-sub>ul{display:none}
+@media(min-width:1025px){.has-sub>ul{position:absolute;top:100%;left:0;width:300px;z-index:20;background:#2d3748;box-shadow:0 2px 13px rgba(0,0,0,.1)}
+.has-sub:hover>ul,.has-sub.open>ul{display:block}
+.has-sub li+li{border-top:3px solid #434d5e}
+.has-sub li a{flex:1;padding:1.05rem 1rem}
+.has-sub li a:hover{background:#3b475b}}
 .banner{background:var(--navy);color:#fff;display:flex;align-items:center;gap:2rem;padding:36px 3.6%}
 .banner h1{flex:0 0 25%;color:#fff;font-size:2rem;margin:0}
 .banner p{border-left:2px solid var(--gold);margin:0;padding:1.1rem 0 1.1rem 2rem;font:italic 1.5rem/1.4 "Marck Script",Georgia,serif}
@@ -82,7 +96,12 @@ footer>div{max-width:1290px;margin:0 auto;display:flex;flex-wrap:wrap;gap:1.5rem
 footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem;flex:1 1 320px;align-content:flex-start}
 footer a{color:#fff;text-decoration:none}
 /* Jak w oryginale: na mniejszych ekranach menu boczne zmienia się w akordeon */
-@media(max-width:1024px){.burger{display:block}.schoolnav{display:none;flex-direction:column}.schoolnav.open{display:flex}
+@media(max-width:1024px){.burger{display:block}.schoolnav{display:none}
+.schoolnav.open{display:block;position:fixed;top:0;right:0;bottom:0;width:min(356px,90vw);overflow-y:auto;z-index:50;background:#0a0d12;padding:.6rem 1.4rem 2rem 1.6rem;box-shadow:0 0 0 100vmax rgba(0,0,0,.4);font-size:.92rem}
+.schoolnav .close{display:block;margin-left:auto;font-size:2rem;line-height:1;padding:.2rem .5rem}
+.schoolnav>ul{display:block}.schoolnav li{flex-wrap:wrap;border-bottom:1px solid #252a32}.schoolnav a{flex:1;padding:.8rem .4rem}
+.has-sub>button{border-left:1px solid #252a32;padding:1.1rem}.has-sub.open>ul{display:block;flex:0 0 100%;padding-left:.9rem;border-top:1px solid #252a32}.has-sub li:last-child{border:0}.schoolnav a.current{color:#6aa9e9}
+
 .tabs{flex-direction:column;align-items:stretch;gap:5px;margin-top:1rem}.side{display:contents}main{order:1;border:0;padding:1.2rem 0 1.8rem}.side a.after{order:2}}
 @media(max-width:640px){.banner{flex-direction:column;align-items:stretch;gap:1rem;padding:1.25rem 1rem}.banner h1{font-size:1.7rem}.banner p{border-left:0;border-top:2px solid var(--gold);padding:1rem 0 0;font-size:1.25rem}
 .plans,.pay{grid-template-columns:1fr}.actions{gap:.7rem}.actions a{padding:1rem}.kid{grid-template-columns:1fr auto;margin-bottom:1rem}.kid input{grid-column:1/-1}}
