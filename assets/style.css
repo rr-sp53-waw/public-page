@@ -116,9 +116,6 @@ main .people li{max-width:none;text-align:center;display:flex;flex-direction:col
 .people b{color:var(--navy)}
 .people li>span:last-child{font-size:.9rem;color:var(--muted);margin-top:.2rem}
 .avatar{width:76px;height:76px;border-radius:50%;background:var(--blue);color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;font-weight:700;margin-bottom:.7rem}
-.icon{display:flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:12px;background:var(--blue-bg);color:var(--blue);margin-bottom:.8rem}
-.icon.no{background:#fdeceb;color:#b3382c}
-.icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .ways{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2rem}
 .ways a{color:#fff;text-decoration:none;border-radius:14px;padding:1.1rem 1.3rem}
 .ways b{display:block;font-size:1.15rem}
@@ -139,3 +136,12 @@ main .people li{max-width:none;text-align:center;display:flex;flex-direction:col
 .posters img{display:block;width:100%;height:auto;aspect-ratio:5/7;object-fit:cover;object-position:top;border:1px solid var(--line);border-radius:8px;margin-bottom:.5rem}
 .posters a:hover span{text-decoration:underline}
 @media(max-width:640px){.ways{grid-template-columns:1fr;gap:.7rem}.fundhead,.fundbody{padding-left:1rem;padding-right:1rem}.posters{grid-template-columns:1fr 1fr}}
+.pic{padding:0 0 1.2rem;overflow:hidden}
+.pic h4,.pic p{margin-left:1.2rem;margin-right:1.2rem}
+.pic h4{font-size:1.2rem}
+.art{display:flex;align-items:center;justify-content:center;padding:1.3rem 0;margin-bottom:1.1rem}
+.art svg{width:112px;height:112px}
+.c1 .art{background:linear-gradient(140deg,#2b6cb0,#5a9be0)}
+.c2 .art{background:linear-gradient(140deg,#2f9e78,#6fcaa6)}
+.c3 .art{background:linear-gradient(140deg,#e8772e,#f7a660)}
+.c4 .art{background:linear-gradient(140deg,#7387a0,#a9b8ca)}
