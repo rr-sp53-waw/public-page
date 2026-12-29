@@ -4,6 +4,7 @@ Wersja robocza do zebrania uwag, wzór układu i tekstów dla zakładki „Rada 
 
 - Zwykły HTML, CSS i JavaScript, bez budowania. Podgląd: otwórz `index.html` w przeglądarce.
 - Menu i stopka: `assets/site.js` (tam też terminy zebrań). Kalkulator składki i kod QR: `assets/wplaty.js`.
+- Publikacja: https://rr-sp53-waw.github.io/public-page/ z gałęzi `gh-pages`. Po zmianach: `git push origin main main:gh-pages`.
 - Pola do uzupełnienia mają klasę `todo` (żółte tło).
 
 Repozytorium i jego historia są publiczne. Nie dodawaj nazwisk, telefonów, prawdziwego numeru konta ani niezatwierdzonych treści.
